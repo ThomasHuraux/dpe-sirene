@@ -1,0 +1,26 @@
+# Données locales — trop volumineuses pour git
+data/*.csv
+data/*.zip
+data/*.duckdb
+data/quality_report.json
+
+# Garder le répertoire data/ dans git
+!data/.gitkeep
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# macOS
+.DS_Store
+
+# Outils AI internes (non pertinents pour le repo public)
+.wolf/
+.claude/
+CLAUDE.md
+
+# Livraison client (copie de travail)
+livraison/
